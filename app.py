@@ -2,6 +2,7 @@ def greet(name):
     print(f"Hello, {name}")
 
 greet("Mahesh")
+echo "this is master"
 
 
 print("Application Started")
