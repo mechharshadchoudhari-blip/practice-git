@@ -1,9 +1,10 @@
 def greet(name):
     print(f"Hello, {name}")
 
-greet("Harshad")
+greet("Mahesh")
 
 
+print("Application Started")
 
 # Login Feature
 def login():
