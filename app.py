@@ -2,7 +2,7 @@ def greet(name):
     print(f"Hello, {name}")
 
 greet("Mahesh")
-
+echo "this is not master"
 
 print("Application Started")
 
